@@ -15,6 +15,7 @@ descriptions, the aggregate evaluation results, and the evaluation corpus manife
 | [`prompts.md`](prompts.md) | The five M1–M3 prompt templates, verbatim | Approach (Sec. II) |
 | [`aggregate-results.md`](aggregate-results.md) | Aggregate completeness / confidence / accuracy per method, the per-field datasheet comparison, and the trust-tier distribution across all three datasheet corpora | Effectiveness (Sec. IV) |
 | [`corpus.md`](corpus.md) | Evaluation corpus manifests: 20 HuggingFace records, an unfiltered 10-dataset HuggingFace sample (manifest pending), and 16 NCAR GDEX AI-Ready datasets | Effectiveness (Sec. IV), three-corpus datasheet study |
+| [`CODE.md`](CODE.md) / [`patra_augment/`](patra_augment/) | A runnable reconstruction of the two-pass augmentation pipeline and evaluation harness described above -- not a replay of the published run; see `CODE.md` for what's verbatim, what's reconstructed, and what's unverified | Approach (Sec. II), Effectiveness (Sec. IV) |
 
 ## Evaluation setup (summary)
 

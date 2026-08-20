@@ -1,0 +1,22 @@
+{
+  "_comment": "Fallback discovery list for the GDEX AI-Ready corpus, used only when the live search-portal scrape (sources/gdex.py) yields zero ids. Transcribed from ../../corpus.md's 16-dataset manifest, not fetched live.",
+  "source": "corpus.md",
+  "datasets": [
+    {"id": "d010092", "title": "Community Earth System Model v2 Large Ensemble (CESM2 LENS) Zarr Subset", "volume": "340.7 TB"},
+    {"id": "d010096", "title": "CMIP subset of the Coupled Model Intercomparison Project model", "volume": "150.01 MB"},
+    {"id": "d113001", "title": "ECMWF IFS High-Resolution Operational Forecasts", "volume": "279.35 TB"},
+    {"id": "d316009", "title": "NA-CORDEX North American component of the Coordinated Regional Climate Downscaling Experiment", "volume": "55.5 TB"},
+    {"id": "d316010", "title": "The Zarr store of NCAR NA-CORDEX Daily Data", "volume": "9.87 TB"},
+    {"id": "d345001", "title": "CAM6 Data Assimilation Research Testbed (DART) Reanalysis", "volume": "2.8 TB"},
+    {"id": "d559000", "title": "Four-kilometer long-term regional hydroclimate reanalysis over the CONUS", "volume": "815.67 TB"},
+    {"id": "d616000", "title": "Multi-decadal Convection-permitting Simulation of Current Climate", "volume": "427.65 TB"},
+    {"id": "d633000", "title": "ERA5 Reanalysis (0.25 Degree Latitude-Longitude Grid)", "volume": "907.05 TB"},
+    {"id": "d633006", "title": "ERA5 Reanalysis Model Level Data", "volume": "394.79 TB"},
+    {"id": "d633008", "title": "ERA5-Land hourly data from 1950 to present (GDEX Subset)", "volume": "8.89 TB"},
+    {"id": "d640000", "title": "Japanese Reanalysis for Three Quarters of a Century (JRA-3Q)", "volume": "475.38 TB"},
+    {"id": "d651030", "title": "MESACLIP Nominal 1-degree CESM (low-resolution) simulations", "volume": "136.71 TB"},
+    {"id": "d841006", "title": "GridRad-Severe Three-Dimensional Gridded NEXRAD WSR-88D Radar", "volume": "36.51 TB"},
+    {"id": "d850001", "title": "Data to support OSDF example workflows", "volume": "530.23 MB"},
+    {"id": "d916909", "title": "CESM1.2 global simulations with water isotopic tracers and water diffusion", "volume": "44.63 TB"}
+  ]
+}
